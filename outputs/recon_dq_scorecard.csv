@@ -1,0 +1,10 @@
+metric,value
+Ledger records,25000.0
+Settlement records (raw),24980.0
+Duplicate settlement rows,90.0
+Matched cleanly,24490.0
+Missing in settlement,180.0
+Orphan settlement (not in ledger),70.0
+Amount mismatch,120.0
+Currency mismatch,60.0
+Late settlement,150.0
