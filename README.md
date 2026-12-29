@@ -54,7 +54,7 @@ Open [`outputs/Recon_Exception_Report.xlsx`](outputs/Recon_Exception_Report.xlsx
 ```
 
 ## Related projects
-- [banking-ops-sla-dashboard](https://github.com/YOUR_GITHUB_USERNAME/banking-ops-sla-dashboard): SLA and performance dashboard (SQL, Snowflake, DOMO)
-- [ops-volume-forecasting-staffing](https://github.com/YOUR_GITHUB_USERNAME/ops-volume-forecasting-staffing): volume forecast and staffing what-if model
+- [banking-ops-sla-dashboard](https://github.com/JavvajiVarun/banking-ops-sla-dashboard): SLA and performance dashboard (SQL, Snowflake, DOMO)
+- [ops-volume-forecasting-staffing](https://github.com/JavvajiVarun/ops-volume-forecasting-staffing): volume forecast and staffing what-if model
 
 *All data is synthetic. No real customer or bank data is used.*
