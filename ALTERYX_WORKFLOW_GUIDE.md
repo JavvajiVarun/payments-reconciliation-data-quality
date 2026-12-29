@@ -13,7 +13,7 @@ Goal: rebuild the logic in `sql/reconciliation.sql` as an Alteryx Designer workf
 | Matched cleanly | 24,490 |
 
 ## 0. Get Alteryx
-Download the Alteryx Designer free trial. Also check **Alteryx SparkED**, which offers free licenses to students and independent learners. When you're done, take the free **Alteryx Designer Core certification** exam. It's an easy resume line that matches this JD's keyword.
+Alteryx Designer is required (a free trial is available). **Alteryx SparkED** offers free licenses to students and independent learners.
 
 ## 1. Workflow layout (left → right)
 
@@ -68,12 +68,7 @@ Download the Alteryx Designer free trial. Also check **Alteryx SparkED**, which 
 10. **Cross Tab** (Group by counterparty_bank, header = exception_type, value = Count).
 11. **Output Data** → one `.xlsx` with three sheets (use *Overwrite Sheet or Range*).
 
-## 3. Make it "automation"
+## 3. Automation
 - Add a **Text Input + Message tool**: raise a warning if the exception rate is above 3%.
-- Optional: wrap the inputs with an **Interface → File Browse** tool so a business user can pick any day's files. That makes it an **Analytic App**, which is a strong interview talking point.
+- Optional: wrap the inputs with an **Interface → File Browse** tool so a business user can pick any day's files. That makes it an **Analytic App**.
 - Use **Browse** tools during build, then remove them before final save.
-
-## 4. Portfolio evidence
-- Screenshot the full canvas and the Results window showing the counts above
-- Save the workflow as `recon_workflow.yxmd` in this folder and commit it to GitHub
-- Resume line: *"Built an Alteryx reconciliation workflow (25K payments/run) that flags 5 exception types with 100% detection on test data, replacing a manual Excel process."*
